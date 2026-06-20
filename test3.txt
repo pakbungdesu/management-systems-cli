@@ -1,0 +1,10 @@
+978-0-13-110362-7|The Art of UNIX Programming|12
+978-0-262-03384-8|Introduction to Algorithms|7
+978-0-596-52068-7|Learning Python|15
+978-0-201-61622-4|The C Programming Language|9
+978-1-59327-599-0|Automate the Boring Stuff with Python|18
+978-1-491-95604-1|Fluent Python|5
+978-1-449-36132-2|JavaScript: The Good Parts|11
+978-0-321-99278-9|Operating Systems: Three Easy Pieces|4
+978-1-59327-828-1|Black Hat Python|3
+978-1-491-94658-5|Python for Data Analysis|10

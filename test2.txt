@@ -1,0 +1,10 @@
+46270301|John Smith|15/03/1995|456 Oak Street, Springfield, IL 62704, USA
+46270302|Emily Johnson|08/07/1998|789 Pine Avenue, Dallas, TX 75201, USA
+46270303|Michael Brown|02/12/1995|321 Cedar Drive, Albany, NY 12208, USA
+46270304|Sarah Davis|18/05/2000|654 Willow Lane, Albany, NY 12208, USA
+46270305|Jane Doe|22/10/1999|123 Maplewood Lane, Fairview, CA 90210, USA
+46270306|David Wilson|11/09/1997|987 Elm Street, Portland, OR 97205, USA
+46270307|Laura Martinez|30/01/2001|213 Birch Road, Miami, FL 33101, USA
+46270309|Sophia Harris|25/06/1996|572 Spruce Court, Denver, CO 80203, USA
+46270310|James Thompson|04/11/1994|834 Chestnut Blvd, Seattle, WA 98101, USA
+46270311|Pimnara Sujaritchat|22/10/1999|123 Maplewood Lane, Fairview, CA 90210, USA
